@@ -10414,10 +10414,10 @@
    "entry": 46872.78,
    "sl": 46562.5,
    "risk": 310.27999999999884,
-   "res": "open",
+   "res": "partial",
    "hits": 4,
-   "net": null,
-   "ct": null,
+   "net": 5.05,
+   "ct": 1796890500,
    "var": "",
    "amt": null
   },
@@ -10702,11 +10702,12 @@
    "entry": 1465.53,
    "sl": 1449.61,
    "risk": 15.920000000000073,
-   "res": "open",
+   "res": "partial",
    "hits": 1,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": 1.6,
+   "ct": 1796844900,
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1796826900|3": {
    "key": "ETHUSDT|1796826900|3",
@@ -10732,11 +10733,12 @@
    "entry": 1487.89,
    "sl": 1513.38,
    "risk": 25.49000000000001,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1796850900,
+   "var": "",
+   "amt": null
   },
   "SOLUSDT|1796818800|3": {
    "key": "SOLUSDT|1796818800|3",
@@ -10766,6 +10768,51 @@
    "hits": 0,
    "net": -1.0,
    "ct": 1796825700,
+   "var": ""
+  },
+  "SOLUSDT|1796856600|3": {
+   "key": "SOLUSDT|1796856600|3",
+   "sym": "SOLUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1796856600,
+   "entry": 62.33,
+   "sl": 62.14,
+   "risk": 0.18999999999999773,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1796857200,
+   "var": ""
+  },
+  "SOLUSDT|1796862900|4": {
+   "key": "SOLUSDT|1796862900|4",
+   "sym": "SOLUSDT",
+   "dir": -1,
+   "n": 4,
+   "t": 1796862900,
+   "entry": 61.69,
+   "sl": 61.94,
+   "risk": 0.25,
+   "res": "open",
+   "hits": 2,
+   "net": null,
+   "ct": null,
+   "var": ""
+  },
+  "SOLUSDT|1796890200|4": {
+   "key": "SOLUSDT|1796890200|4",
+   "sym": "SOLUSDT",
+   "dir": -1,
+   "n": 4,
+   "t": 1796890200,
+   "entry": 60.19,
+   "sl": 60.64,
+   "risk": 0.45000000000000284,
+   "res": "open",
+   "hits": 0,
+   "net": null,
+   "ct": null,
    "var": ""
   }
  }
