@@ -12497,10 +12497,11 @@
    "sl": 1433.61,
    "risk": 8.070000000000164,
    "res": "open",
-   "hits": 3,
+   "hits": 4,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1797612300|3": {
    "key": "ETHUSDT|1797612300|3",
@@ -12542,10 +12543,11 @@
    "sl": 56.24,
    "risk": 0.6099999999999994,
    "res": "open",
-   "hits": 0,
+   "hits": 1,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "BTCUSDT|1797623400|4": {
    "key": "BTCUSDT|1797623400|4",
@@ -12575,6 +12577,21 @@
    "hits": 0,
    "net": null,
    "ct": null,
+   "var": ""
+  },
+  "ETHUSDT|1797639000|3": {
+   "key": "ETHUSDT|1797639000|3",
+   "sym": "ETHUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797639000,
+   "entry": 1523.43,
+   "sl": 1519.52,
+   "risk": 3.910000000000082,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1797639600,
    "var": ""
   }
  }
