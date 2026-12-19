@@ -12680,11 +12680,12 @@
    "entry": 47173.25,
    "sl": 47271.0,
    "risk": 97.75,
-   "res": "open",
+   "res": "partial",
    "hits": 1,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": 1.6,
+   "ct": 1797714300,
+   "var": "",
+   "amt": null
   },
   "BTCUSDT|1797708900|3": {
    "key": "BTCUSDT|1797708900|3",
