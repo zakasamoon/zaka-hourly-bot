@@ -12528,10 +12528,11 @@
    "sl": 55.15,
    "risk": 1.1099999999999994,
    "res": "open",
-   "hits": 0,
+   "hits": 1,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "SOLUSDT|1797611100|3": {
    "key": "SOLUSDT|1797611100|3",
@@ -12574,10 +12575,11 @@
    "sl": 57.42,
    "risk": 0.7800000000000011,
    "res": "open",
-   "hits": 0,
+   "hits": 1,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1797639000|3": {
    "key": "ETHUSDT|1797639000|3",
@@ -12726,10 +12728,10 @@
    "entry": 1558.32,
    "sl": 1563.02,
    "risk": 4.7000000000000455,
-   "res": "open",
+   "res": "partial",
    "hits": 1,
-   "net": null,
-   "ct": null,
+   "net": 1.6,
+   "ct": 1797771600,
    "var": "",
    "amt": null
   },
@@ -12791,6 +12793,66 @@
    "hits": 0,
    "net": -1.0,
    "ct": 1797746100,
+   "var": ""
+  },
+  "BTCUSDT|1797777300|4": {
+   "key": "BTCUSDT|1797777300|4",
+   "sym": "BTCUSDT",
+   "dir": -1,
+   "n": 4,
+   "t": 1797777300,
+   "entry": 46300.01,
+   "sl": 46515.52,
+   "risk": 215.50999999999476,
+   "res": "open",
+   "hits": 0,
+   "net": null,
+   "ct": null,
+   "var": ""
+  },
+  "ETHUSDT|1797769500|3": {
+   "key": "ETHUSDT|1797769500|3",
+   "sym": "ETHUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797769500,
+   "entry": 1554.64,
+   "sl": 1551.64,
+   "risk": 3.0,
+   "res": "partial",
+   "hits": 3,
+   "net": 4.449999999999999,
+   "ct": 1797772500,
+   "var": ""
+  },
+  "ETHUSDT|1797775500|4": {
+   "key": "ETHUSDT|1797775500|4",
+   "sym": "ETHUSDT",
+   "dir": -1,
+   "n": 4,
+   "t": 1797775500,
+   "entry": 1540.69,
+   "sl": 1564.29,
+   "risk": 23.59999999999991,
+   "res": "open",
+   "hits": 0,
+   "net": null,
+   "ct": null,
+   "var": ""
+  },
+  "SOLUSDT|1797766800|3": {
+   "key": "SOLUSDT|1797766800|3",
+   "sym": "SOLUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797766800,
+   "entry": 59.91,
+   "sl": 59.81,
+   "risk": 0.09999999999999432,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1797768900,
    "var": ""
   }
  }
