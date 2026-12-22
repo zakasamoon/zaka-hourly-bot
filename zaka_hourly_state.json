@@ -12482,10 +12482,11 @@
    "sl": 44283.1,
    "risk": 716.8899999999994,
    "res": "open",
-   "hits": 0,
+   "hits": 2,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1797604200|3": {
    "key": "ETHUSDT|1797604200|3",
@@ -12835,11 +12836,12 @@
    "entry": 1540.69,
    "sl": 1564.29,
    "risk": 23.59999999999991,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1797976800,
+   "var": "",
+   "amt": null
   },
   "SOLUSDT|1797766800|3": {
    "key": "SOLUSDT|1797766800|3",
@@ -12896,10 +12898,10 @@
    "entry": 59.49,
    "sl": 60.12,
    "risk": 0.6299999999999955,
-   "res": "open",
+   "res": "partial",
    "hits": 1,
-   "net": null,
-   "ct": null,
+   "net": 1.6,
+   "ct": 1797972000,
    "var": "",
    "amt": null
   },
@@ -12943,11 +12945,12 @@
    "entry": 1505.73,
    "sl": 1520.25,
    "risk": 14.519999999999982,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1797972000,
+   "var": "",
+   "amt": null
   },
   "SOLUSDT|1797840900|4": {
    "key": "SOLUSDT|1797840900|4",
@@ -12958,11 +12961,12 @@
    "entry": 58.55,
    "sl": 59.14,
    "risk": 0.5900000000000034,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1797971100,
+   "var": "",
+   "amt": null
   },
   "BTCUSDT|1797890700|3": {
    "key": "BTCUSDT|1797890700|3",
@@ -13128,11 +13132,12 @@
    "entry": 1497.89,
    "sl": 1504.87,
    "risk": 6.979999999999791,
-   "res": "open",
+   "res": "partial",
    "hits": 2,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": 2.05,
+   "ct": 1797971100,
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1797917100|4": {
    "key": "ETHUSDT|1797917100|4",
@@ -13143,11 +13148,12 @@
    "entry": 1469.18,
    "sl": 1490.01,
    "risk": 20.829999999999927,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1797971100,
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1797928200|3": {
    "key": "ETHUSDT|1797928200|3",
@@ -13159,10 +13165,11 @@
    "sl": 1454.9,
    "risk": 8.759999999999991,
    "res": "open",
-   "hits": 0,
+   "hits": 4,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "SOLUSDT|1797916800|4": {
    "key": "SOLUSDT|1797916800|4",
@@ -13264,10 +13271,101 @@
    "entry": 56.91,
    "sl": 57.25,
    "risk": 0.3400000000000034,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1797963900,
+   "var": "",
+   "amt": null
+  },
+  "ETHUSDT|1797968100|3": {
+   "key": "ETHUSDT|1797968100|3",
+   "sym": "ETHUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797968100,
+   "entry": 1479.42,
+   "sl": 1474.38,
+   "risk": 5.039999999999964,
+   "res": "open",
+   "hits": 6,
+   "net": null,
+   "ct": null,
+   "var": ""
+  },
+  "ETHUSDT|1797973800|3": {
+   "key": "ETHUSDT|1797973800|3",
+   "sym": "ETHUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797973800,
+   "entry": 1532.7,
+   "sl": 1525.92,
+   "risk": 6.779999999999973,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1797974100,
+   "var": ""
+  },
+  "ETHUSDT|1797974700|3": {
+   "key": "ETHUSDT|1797974700|3",
+   "sym": "ETHUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797974700,
+   "entry": 1536.05,
+   "sl": 1525.88,
+   "risk": 10.169999999999845,
+   "res": "open",
+   "hits": 1,
+   "net": null,
+   "ct": null,
+   "var": ""
+  },
+  "ETHUSDT|1797979800|3": {
+   "key": "ETHUSDT|1797979800|3",
+   "sym": "ETHUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797979800,
+   "entry": 1567.16,
+   "sl": 1552.91,
+   "risk": 14.25,
    "res": "open",
    "hits": 0,
    "net": null,
    "ct": null,
+   "var": ""
+  },
+  "SOLUSDT|1797973800|3": {
+   "key": "SOLUSDT|1797973800|3",
+   "sym": "SOLUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797973800,
+   "entry": 60.24,
+   "sl": 59.81,
+   "risk": 0.4299999999999997,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1797974100,
+   "var": ""
+  },
+  "SOLUSDT|1797979800|3": {
+   "key": "SOLUSDT|1797979800|3",
+   "sym": "SOLUSDT",
+   "dir": 1,
+   "n": 3,
+   "t": 1797979800,
+   "entry": 61.79,
+   "sl": 61.34,
+   "risk": 0.44999999999999574,
+   "res": "loss",
+   "hits": 0,
+   "net": -1.0,
+   "ct": 1797981000,
    "var": ""
   }
  }
