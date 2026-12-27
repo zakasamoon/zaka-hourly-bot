@@ -13890,11 +13890,12 @@
    "entry": 49657.08,
    "sl": 50275.5,
    "risk": 618.4199999999983,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1798394100,
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1798188300|3": {
    "key": "ETHUSDT|1798188300|3",
@@ -13935,11 +13936,12 @@
    "entry": 1589.29,
    "sl": 1608.48,
    "risk": 19.190000000000055,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1798394100,
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1798211400|4": {
    "key": "ETHUSDT|1798211400|4",
