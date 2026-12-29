@@ -14770,10 +14770,11 @@
    "sl": 48931.27,
    "risk": 163.32999999999447,
    "res": "open",
-   "hits": 0,
+   "hits": 2,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "BTCUSDT|1798539300|4": {
    "key": "BTCUSDT|1798539300|4",
@@ -14800,10 +14801,11 @@
    "sl": 1571.09,
    "risk": 6.5,
    "res": "open",
-   "hits": 0,
+   "hits": 2,
    "net": null,
    "ct": null,
-   "var": ""
+   "var": "",
+   "amt": null
   },
   "ETHUSDT|1798531500|4": {
    "key": "ETHUSDT|1798531500|4",
@@ -14829,11 +14831,12 @@
    "entry": 1553.53,
    "sl": 1558.15,
    "risk": 4.620000000000118,
-   "res": "open",
+   "res": "loss",
    "hits": 0,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": -1.0,
+   "ct": 1798554600,
+   "var": "",
+   "amt": null
   },
   "SOLUSDT|1798527900|4": {
    "key": "SOLUSDT|1798527900|4",
@@ -14844,11 +14847,12 @@
    "entry": 59.96,
    "sl": 60.11,
    "risk": 0.14999999999999858,
-   "res": "open",
+   "res": "partial",
    "hits": 1,
-   "net": null,
-   "ct": null,
-   "var": ""
+   "net": 1.6,
+   "ct": 1798554600,
+   "var": "",
+   "amt": null
   }
  }
 }
